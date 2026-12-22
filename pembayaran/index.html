@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="light dark">
+    <title>Pembayaran</title>
+</head>
+<body style="font: 14px Arial; margin: 0">
+    <form id="bayar">
+        <label for="uang">Uang bayar (Rp)</label><br>
+        <input type="number" id="uang" min="0" required style="padding: 8px; margin-top: 6px; width: 45%">
+        <button style="padding: 8px; cursor: pointer">Hitung kembalian</button>
+    </form>
+    <p id="hasil"></p>
+
+    <script type="module">
+        import "./kembalian.js";
+    </script>
+</body>
+</html>
